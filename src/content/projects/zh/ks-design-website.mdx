@@ -1,0 +1,44 @@
+---
+title: "凱斯整合行銷官網"
+description: "任職公司的自家官網全站前端切版，首頁以 CSS 橫向捲動搭配視差效果，HTML + SCSS + jQuery 架構。"
+lang: "zh"
+slug: "ks-design-website"
+status: "online"
+tags: ["HTML", "SCSS", "jQuery", "Bootstrap", "Isotope"]
+cover: "/images/projects/ks-design-website.webp"
+liveUrl: "https://alvintsai7914.github.io/ks-design-website/"
+sourceUrl: "https://github.com/AlvinTsai7914/ks-design-website"
+order: 4
+featured: true
+date: "2022-03"
+---
+
+## 專案概述
+
+凱斯整合行銷（KASSER）的公司官網，是我進入凱斯後最早負責的專案之一。首頁採用橫向捲動的版面，搭配多層視差與進場動畫，呈現公司跨國（台灣、日本、泰國、馬來西亞、新加坡）的服務據點；內頁涵蓋關於我們、服務項目、解決方案、作品集、知識庫與聯絡我們。
+
+![首頁主視覺:橫向捲動版面](/images/projects/details/ks-design-website-1.webp)
+
+## 我的角色
+
+前端工程師，負責：
+
+- 官網全站前端切版：首頁、關於我們、服務、解決方案、作品列表／內頁、知識庫、聯絡我們、404
+- SCSS 架構規劃：全域變數、mixins、元件，首頁與內頁分開編譯
+- 首頁橫向捲動、視差與進場動畫
+- 作品列表的瀑布流篩選排版
+- RWD 響應式版面與中英文語系樣式
+
+![首頁服務項目區段](/images/projects/details/ks-design-website-2.webp)
+
+## 技術重點
+
+- **純 CSS 橫向捲動視差**：以 `rotate(-90deg)` 將直向捲動轉為橫向，再用 `perspective` 讓不同圖層以不同速度移動
+- **捲動觸發動畫**：IntersectionObserver 偵測區段進入畫面，動態掛上 Animate.css 動畫
+- **瀑布流篩選**：Isotope + Packery 處理作品列表的分類篩選與排版
+- **SCSS 模組化**：變數、mixins、元件拆分，首頁／內頁各自編譯 CSS
+- **套件整合**：Bootstrap 4、jQuery、Slick 輪播、SimpleBar 自訂捲軸
+
+## 原始碼
+
+[github.com/AlvinTsai7914/ks-design-website](https://github.com/AlvinTsai7914/ks-design-website)
