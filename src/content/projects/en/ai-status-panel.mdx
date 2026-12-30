@@ -1,0 +1,41 @@
+---
+title: "AI Conversation Status Panel"
+description: "A floating Windows panel that shows the status of Claude, ChatGPT and Gemini conversations on top of other windows, and alerts you when one finishes or needs a reply."
+lang: "en"
+slug: "ai-status-panel"
+status: "offline"
+tags: ["TypeScript", "Chrome Extension", "C#", "WPF", ".NET 8"]
+cover: "/images/projects/ai-status-panel.webp"
+order: 1
+featured: false
+date: "2026-12"
+---
+
+## Overview
+
+A personal project. I often have several AI conversations open at once, and after switching to something else I would forget which ones were still running and which were already waiting for me. I built this panel to keep track of them.
+
+The panel floats above other windows and normally stays collapsed as a small bar. When a conversation finishes or needs a reply, it expands into a card, and one click switches to that conversation.
+
+![Actual screenshot while coding: the alert at the top shows a conversation waiting for a reply, and the labels on the left show the status of each conversation (demo data)](/images/projects/details/ai-status-panel-1.webp)
+
+## My Role
+
+Solo project, built with help from Claude. I was responsible for:
+
+- Planning the features, status categories and interaction flow
+- The Windows panel: top alerts, side labels, full list and settings window
+- The Chrome extension that detects conversation status on the ChatGPT, Gemini and Claude websites
+- Reading conversation status that the Claude desktop app stores locally
+
+![Four states of the panel: collapsed, a conversation needing attention, a new alert, and the full list (the panel is rendered by the app; the background and captions were added afterwards; demo data)](/images/projects/details/ai-status-panel-2.webp)
+
+_All conversations shown are demo data. The first image is an actual screenshot. The cover and the second image use panels rendered by the app, with backgrounds and captions added afterwards. The interface is in Traditional Chinese._
+
+## Technical Highlights
+
+- **Stays out of the way**: When collapsed, mouse clicks pass straight through the panel and it never takes keyboard focus
+- **One status format**: Each source converts its status into the same format, so the panel doesn't need to know where it came from, which limits what has to change when adding a service
+- **Web status detection**: The extension watches page changes with MutationObserver and reports to the panel only when a status changes
+- **No guessing**: If a status can't be read or determined, the panel shows it as undetectable; the statuses that can be detected vary by service
+- **Data stays on the device**: It only reads status and uploads nothing. The receiver listens only on `127.0.0.1`, and the extension must be paired with a 6-digit code before it can report

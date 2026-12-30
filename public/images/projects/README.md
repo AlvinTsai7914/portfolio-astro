@@ -27,6 +27,7 @@ cover: "/images/projects/{slug}.jpg"
 | `twitch-react` | Twitch 首頁複刻 | ✅ 桌機+手機並排(API 已停用,mock 資料重現 UI) |
 | `great-food` | Great Food 餐飲網站 | ✅ 3D 透視堆疊(repo 本地渲染截圖) |
 | `ks-design-website` | 凱斯整合行銷官網 | ✅ 深藍底斜放橫向膠片帶(首頁 5 段橫向捲動,repo 本地渲染;實名不去品牌化) |
+| `ai-status-panel` | AI 對話狀態浮動面板 | ✅ 深色底疊放面板實際畫面(對話為示範資料) |
 
 > 六案六風格。產線腳本在 `.preview/`(git ignored):截圖 `shoot-*.mjs`、風格模板 `style-final.mjs`、
 > 斜拼 `compose-tiles.mjs`;源圖備份在 `.preview/src-images/`。
