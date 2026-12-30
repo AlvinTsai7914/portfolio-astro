@@ -1,6 +1,6 @@
 ---
 title: "Financial Corporate Website"
-description: "Corporate website rebuild for a financial holdings group — from zero planning to 90+ pages of markup completed in two months. Integrated Claude Code and Windsurf into the daily workflow."
+description: "Corporate website rebuild for a financial holdings group — from zero planning to 90+ pages of markup, with the main pages done in about two months. Integrated Claude Code and Windsurf into the daily workflow."
 lang: "en"
 slug: "financial-corporate-site"
 status: "offline"
@@ -13,24 +13,27 @@ date: "2025-07"
 
 ## Overview
 
-Corporate website redesign for a financial holdings group. Started from zero planning and completed 90+ pages of markup within two months. The project is in development and not yet live.
+Corporate website redesign for a financial holdings group. Started from zero planning. The site has 90+ pages, and the main ones were done in about two months. The project is in development and not yet live.
 
 ## My Role
 
-Frontend developer, responsible for:
+I was the sole frontend developer, working with designers, PMs, and backend engineers. I was responsible for:
 
-- React + TypeScript component development
+- React + TypeScript development, including splitting out shared components
+- Connecting pages to backend data
+- A questionnaire form, including submission
 - SCSS styling system
 - Bootstrap customization and responsive design
 - Package management with pnpm
-- Collaboration with designers, PMs, and backend engineers
+- Passed the Freego accessibility check (Level A)
 
 ![News center page mock](/images/projects/details/financial-corporate-site-2.webp)
 
 ## Technical Highlights
 
+- **Pages that look alike but work differently**: The hardest part of this project was that many pages looked similar but each needed something different: some needed rich text, others a year filter. Some pages share logic but not styles. News and awards use the same year filtering, but news shows a dropdown with cards while awards shows tabs with a timeline. Others share styles but not logic. Annual reports use the same year dropdown, but the data format is different, so the filtering is written separately. I moved year filtering and sorting into shared functions, and built the dropdown and file list as shared components, with parameters for each page's differences.
 - **AI workflow integration**: Adopted Claude Code and Windsurf to handle repetitive markup tasks, boosting day-to-day productivity
-- **Markup at scale**: Content architecture planned from zero; 90+ pages completed within two months
+- **Markup at scale**: Content architecture planned from zero; 90+ pages in total, with the main ones done in about two months
 
 ## Status
 
